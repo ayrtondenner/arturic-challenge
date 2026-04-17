@@ -1,0 +1,5 @@
+FILE: inspect/pdf/img-000.png
+  size: 370x370
+  data: https://d1ihdmbljgo2cz.cloudfront.net
+  version: 3
+  location: TL=(40,40) BR=(330,330)

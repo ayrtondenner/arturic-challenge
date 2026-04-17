@@ -1,0 +1,19 @@
+file: macro_data_refinement/facility_exterior.png
+size: 4616867 bytes
+first 16 bytes: 89504e470d0a1a0a0000000d49484452
+last  16 bytes: 3adbb15e0000000049454e44ae426082
+signature: PNG
+chunks: 75
+chunk histogram: {"IHDR":1,"iCCP":1,"eXIf":1,"IDAT":71,"IEND":1}
+bytes after IEND (trailing data): 0
+IHDR: 1920x1280 bit_depth=8 color_type=2 compression=0 filter=0 interlace=0
+  eXIf chunk @26999 len=140: first 64 hex = 4d4d002a00000008000188250004000000010000001a00000000000500000001000000040203000000010002000000024e00000000020005000000030000005c
+eXIf size: 140, endian: big
+-- IFD0 @ 8 (1 entries)
+   GPSInfoPointer (tag=34853 type=LONG count=1) = 26
+-- GPS IFD @ 26 (5 entries)
+   GPSVersionID (tag=0 type=BYTE count=4) = 2, 3, 0, 0
+   GPSLatitudeRef (tag=1 type=ASCII count=2) = N
+   GPSLatitude (tag=2 type=RATIONAL count=3) = 40/1(=40.000000), 21/1(=21.000000), 6849/125(=54.792000)
+   GPSLongitudeRef (tag=3 type=ASCII count=2) = W
+   GPSLongitude (tag=4 type=RATIONAL count=3) = 74/1(=74.000000), 9/1(=9.000000), 502073/10000(=50.207300)

@@ -1,0 +1,62 @@
+=== TOP-LEVEL FILES ===
+macro_data_refinement/README.md:             ASCII text
+macro_data_refinement/welcome_packet.pdf:    PDF document, version 1.7
+macro_data_refinement/facility_exterior.png: PNG image data, 1920 x 1280, 8-bit/color RGB, non-interlaced
+
+=== QUARTERLY_OUTPUT (first 15 per dir) ===
+-- MDR --
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0066.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0056.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0007.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0052.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0183.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0249.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0111.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0196.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0104.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0135.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0166.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0191.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0006.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0197.mdr: JSON text data
+macro_data_refinement/quarterly_output/sessions/MDR/MDR-0206.mdr: JSON text data
+-- SA --
+macro_data_refinement/quarterly_output/sessions/SA/SA-0012.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0044.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0065.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0074.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0095.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0061.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0021.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0048.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0073.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0089.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0063.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0020.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0098.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/SA-0071.csv: CSV ASCII text
+macro_data_refinement/quarterly_output/sessions/SA/WB-0007.txt: ASCII text
+-- WB --
+macro_data_refinement/quarterly_output/sessions/WB/WB-0042.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0003.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0011.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0021.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0022.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0007.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0016.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0050.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0033.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0046.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0015.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0027.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0031.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/WB-0038.txt:  ASCII text
+macro_data_refinement/quarterly_output/sessions/WB/MDR-0207.mdr: JSON text data
+
+=== UNIQUE file(1) signatures across all 415 files ===
+    247 JSON text data
+     91   CSV ASCII text
+     47   ASCII text
+     16  JSON text data
+     10  CSV ASCII text
+      4  ASCII text

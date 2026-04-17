@@ -1,0 +1,15 @@
+HTTP/2 200 
+content-type: text/html
+content-length: 2796
+date: Thu, 16 Apr 2026 22:28:28 GMT
+last-modified: Mon, 23 Feb 2026 05:05:24 GMT
+etag: "9beab7ec4b970992dcd226eceac21722"
+x-amz-server-side-encryption: AES256
+cache-control: max-age=300
+accept-ranges: bytes
+server: AmazonS3
+x-cache: Miss from cloudfront
+via: 1.1 038457f797aa314915a62d82c1c45e26.cloudfront.net (CloudFront)
+x-amz-cf-pop: MIA3-P2
+x-amz-cf-id: WldIGEbu6guyaxoknOs-De9egFTSK4jT0NZ0ru0GDJDo2fgy6u-3Cg==
+

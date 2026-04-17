@@ -205,3 +205,9 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+inspect/.node/node_modules/*
+inspect/.node/package-lock.json
+.remember/tmp/*
+macro_data_refinement/quarterly_output/sessions/*

@@ -1,0 +1,78 @@
+=== MDR sample parse ===
+-- macro_data_refinement/quarterly_output/sessions/MDR/MDR-0066.mdr --
+keys: ['session_id', 'processor', 'department', 'timestamp', 'entries']
+snippet: {"session_id": "MDR-0066", "processor": "Lena.P", "department": "MDR", "timestamp": "2025-11-20T16:18:00", "entries": [{"ref": "BL-A879", "bin": "BL", "value": 353.89, "category": "alpha"}, {"ref": "AX-A880", "bin": "AX", "value": 272.92, "category": "beta"}, {"ref": "BL-A881", "bin": "BL", "value":
+-- macro_data_refinement/quarterly_output/sessions/MDR/MDR-0156.mdr --
+keys: ['session_id', 'processor', 'department', 'timestamp', 'entries']
+snippet: {"session_id": "MDR-0156", "processor": "James.L", "department": "MDR", "timestamp": "2025-11-21T11:07:00", "entries": [{"ref": "GR-C112", "bin": "GR", "value": 130.34, "category": "gamma"}, {"ref": "BL-C113", "bin": "BL", "value": 247.84, "category": "delta"}, {"ref": "BL-C114", "bin": "BL", "value
+-- macro_data_refinement/quarterly_output/sessions/WB/MDR-0207.mdr --
+keys: ['session_id', 'processor', 'department', 'timestamp', 'entries']
+snippet: {"session_id": "MDR-0207", "processor": "Dr.Voss", "department": "WB", "timestamp": "2025-11-21T15:05:00", "entries": [{"ref": "SP-C752", "bin": "SP", "value": 272.59, "category": "alpha"}, {"ref": "SP-C753", "bin": "SP", "value": 318.49, "category": "gamma"}, {"ref": "SP-C754", "bin": "SP", "value"
+
+=== CSV sample (first 3 lines of 5 files across depts) ===
+-- macro_data_refinement/quarterly_output/sessions/SA/SA-0012.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0012,Clara.M,SA,2025-10-09T10:33:00,SP-D523,SP,121.52,delta
+SA-0012,Clara.M,SA,2025-10-09T10:33:00,BL-D524,BL,58.15,alpha
+-- macro_data_refinement/quarterly_output/sessions/MDR/SA-0067.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0067,Nora.K,MDR,2025-12-08T13:00:00,BL-E218,BL,461.77,beta
+SA-0067,Nora.K,MDR,2025-12-08T13:00:00,GR-E219,GR,496.13,beta
+-- macro_data_refinement/quarterly_output/sessions/MDR/SA-0069.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0069,Lena.P,MDR,2025-10-09T11:29:00,SP-E235,SP,49.19,delta
+SA-0069,Lena.P,MDR,2025-10-09T11:29:00,SP-E236,SP,407.73,gamma
+-- macro_data_refinement/quarterly_output/sessions/MDR/SA-0072.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0072,Felix.G,TESTING,2025-11-20T15:06:00,SP-E264,SP,417.58,gamma
+SA-0072,Felix.G,TESTING,2025-11-20T15:06:00,SP-E265,SP,41.82,gamma
+-- macro_data_refinement/quarterly_output/sessions/MDR/SA-0077.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0077,Nora.K,MDR,2025-11-21T09:00:00,GR-E320,GR,177.63,beta
+SA-0077,Nora.K,MDR,2025-11-21T09:00:00,BL-E321,BL,495.65,gamma
+-- macro_data_refinement/quarterly_output/sessions/MDR/SA-0078.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0078,Clara.M,TESTING,2025-10-03T13:41:00,SP-E330,SP,485.1,delta
+SA-0078,Clara.M,TESTING,2025-10-03T13:41:00,SP-E331,SP,75.7,alpha
+-- macro_data_refinement/quarterly_output/sessions/MDR/SA-0080.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0080,Clara.M,HR,2025-10-28T17:42:00,BL-E362,BL,178.69,delta
+SA-0080,Clara.M,HR,2025-10-28T17:42:00,BL-E363,BL,456.27,gamma
+-- macro_data_refinement/quarterly_output/sessions/MDR/SA-0081.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0081,Nora.K,MDR,2025-11-24T08:00:00,GR-E373,GR,177.26,delta
+SA-0081,Nora.K,MDR,2025-11-24T08:00:00,GR-E374,GR,82.02,alpha
+-- macro_data_refinement/quarterly_output/sessions/MDR/SA-0083.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0083,Felix.G,QA,2025-10-31T12:16:00,BL-E396,BL,488.95,alpha
+SA-0083,Felix.G,QA,2025-10-31T12:16:00,SP-E397,SP,479.72,gamma
+-- macro_data_refinement/quarterly_output/sessions/MDR/SA-0084.csv --
+session_id,processor,department,timestamp,ref,bin,output_metric,classification
+SA-0084,Nora.K,MDR,2025-12-22T08:00:00,GR-E406,GR,286.93,beta
+SA-0084,Nora.K,MDR,2025-12-22T08:00:00,GR-E407,GR,211.26,alpha
+
+=== TXT sample (first 3 lines of WB/*.txt and cross-dept WB) ===
+-- macro_data_refinement/quarterly_output/sessions/WB/WB-0003.txt --
+SESSION: WB-0003
+PROCESSOR: Dr.Voss
+DEPARTMENT: WB
+-- macro_data_refinement/quarterly_output/sessions/SA/WB-0007.txt --
+SESSION: WB-0007
+PROCESSOR: Felix.G
+DEPARTMENT: SA
+-- macro_data_refinement/quarterly_output/sessions/MDR/WB-0036.txt --
+SESSION: WB-0036
+PROCESSOR: Dr.Voss
+DEPARTMENT: MR
+-- macro_data_refinement/quarterly_output/sessions/MDR/WB-0037.txt --
+SESSION: WB-0037
+PROCESSOR: Lena.P
+DEPARTMENT: MDR
+-- macro_data_refinement/quarterly_output/sessions/MDR/WB-0041.txt --
+SESSION: WB-0041
+PROCESSOR: Dr.Voss
+DEPARTMENT: TESTING
+-- macro_data_refinement/quarterly_output/sessions/MDR/WB-0043.txt --
+SESSION: WB-0043
+PROCESSOR: Nora.K
+DEPARTMENT: MDR

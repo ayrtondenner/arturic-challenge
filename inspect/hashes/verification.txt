@@ -1,0 +1,9 @@
+=== Verify top-level hashes unchanged ===
+macro_data_refinement/README.md: OK
+macro_data_refinement/welcome_packet.pdf: OK
+macro_data_refinement/facility_exterior.png: OK
+
+=== Verify quarterly_output hashes unchanged ===
+
+=== git status on macro_data_refinement ===
+?? macro_data_refinement/

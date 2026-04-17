@@ -1,0 +1,47 @@
+               A RT U R I C I N D U S T R I E S
+                           PURPOSE          ·   PRECISION                       ·   PROGRESS
+
+
+
+
+                Welcome Packet — Macro Data Refinement
+
+Welcome, Refiner. Your contribution begins now.
+
+You have been assigned to the Macro Data Refinement division. Your responsibility is to process
+the quarterly output files and report the verified output metric for the quarter.
+
+
+YOUR ASSIGNMENT
+
+
+
+   Process all quarterly output files using the validation rules specified in the Employee
+   Portal. Calculate the sum of all valid entry values across all departments.
+
+   Access the Employee Portal using the link below to retrieve the Department Directory,
+   Processing Manual, and any applicable compliance documentation.
+
+
+
+
+                             A RT U R I C I N D U S T R I E S E M P L OY E E P O RTA L
+
+
+
+DELIVERABLE
+
+
+
+   Submit a git repository containing your code, the final sum, and a brief explanation (~400
+   words) of your methodology and any anomalies encountered.
+
+
+
+Facility photo enclosed for your records. This image has been processed per Directive 7.4 — all
+layers are authentic and unaltered. All materials in this packet are the property of Arturic
+Industries and are intended solely for the assigned Refiner.
+
+                 "The data endures when we do not. It is our duty to refine it, as it refines us."
+                                            — A l d r i c A r t u r i c , Fo u n d e r
+

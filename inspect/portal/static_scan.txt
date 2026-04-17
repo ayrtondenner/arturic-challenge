@@ -1,0 +1,20 @@
+=== Scripts/iframes/event handlers ===
+inspect/portal/compliance.html:49:  <script>
+(no hits => no JS/active-content)
+
+=== External URLs ===
+
+=== Form/input tags ===
+inspect/portal/compliance.html:34:        <input type="text" id="access-code" name="access-code" autocomplete="off" placeholder="Enter code">
+inspect/portal/compliance.html:35:        <button type="button" id="submit-btn">Submit</button>
+(no hits => no submission endpoint)
+=== CSS url() / @import / expression / javascript: ===
+27:  scroll-behavior: smooth;
+(empty => CSS has no network refs or active rules)
+
+=== Re-confirm integrity of downloaded pages ===
+f8c7f5247eaf41fece63d996ba5e8d1ef0c3b2ec964634fb44a33d8f6cf66b1f  inspect/portal/compliance.html
+c4c2e4090ced15438a4e52560bae9bd19ba8befc08c204e66db1091956c41802  inspect/portal/directory.html
+b84abdd3faa501130fe51a04b55edaee91cbc32929adc4c60744f36fa86b742e  inspect/portal/index.html
+7d9f77bd291f89a0f8ffb4b03c14a578fc4a0f8de7ab9ffa39f95543c8946dce  inspect/portal/manual.html
+8a2288ec8b577b2fc4375294fc3b9dadbb72b26f1bac24da3e205f38f0322147  inspect/portal/style.css

@@ -1,0 +1,21 @@
+=== SYMLINKS ===
+=== OUT-OF-TREE entries (not under sessions/) ===
+=== EXECUTABLE or WORLD-WRITABLE files ===
+=== Leftover archive files anywhere ===
+=== File count per department ===
+MDR: 261
+SA: 99
+WB: 55
+=== Extensions per department ===
+-- MDR --
+     10 csv
+    247 mdr
+      4 txt
+-- SA --
+     90 csv
+      8 mdr
+      1 txt
+-- WB --
+      1 csv
+      8 mdr
+     46 txt

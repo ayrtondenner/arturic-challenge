@@ -1,0 +1,515 @@
+/* =========================================
+   ARTURIC INDUSTRIES — INTERNAL PORTAL
+   Facility Stylesheet v4.7.1
+   Authorized by: Office of the Director
+   ========================================= */
+
+:root {
+  --arturic-dark: #3a5a40;
+  --arturic-mid: #588157;
+  --arturic-light: #a3b18a;
+  --arturic-pale: #dad7cd;
+  --arturic-white: #f5f5f0;
+  --arturic-black: #1a1a1a;
+  --arturic-gray: #6b6b6b;
+  --arturic-border: #c8c4b8;
+  --arturic-red: #8b3a3a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--arturic-white);
+  color: var(--arturic-black);
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- HEADER / BRANDING ---- */
+
+.site-header {
+  background-color: var(--arturic-dark);
+  color: var(--arturic-white);
+  padding: 1.5rem 2rem;
+  border-bottom: 3px solid var(--arturic-mid);
+}
+
+.site-header .brand {
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+}
+
+.site-header .motto {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: var(--arturic-light);
+  margin-top: 0.25rem;
+  text-transform: uppercase;
+}
+
+/* ---- NAVIGATION ---- */
+
+.site-nav {
+  background-color: #f0ede4;
+  border-bottom: 1px solid var(--arturic-border);
+  padding: 0.6rem 2rem;
+}
+
+.site-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+.site-nav a {
+  color: var(--arturic-dark);
+  text-decoration: none;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.2rem 0;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.site-nav a:hover {
+  border-bottom-color: var(--arturic-mid);
+}
+
+/* ---- MAIN CONTENT ---- */
+
+.content {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 3rem 2rem 4rem;
+  flex: 1;
+}
+
+.content h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--arturic-dark);
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.05em;
+}
+
+.content h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--arturic-dark);
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--arturic-border);
+  padding-bottom: 0.4rem;
+}
+
+.content h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--arturic-mid);
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.content p {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.content ul, .content ol {
+  margin: 0.75rem 0 1.25rem 1.5rem;
+  color: #333;
+}
+
+.content li {
+  margin-bottom: 0.4rem;
+}
+
+.content strong {
+  color: var(--arturic-black);
+}
+
+/* ---- DIVIDER ---- */
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--arturic-border);
+  margin: 2rem 0;
+}
+
+/* ---- BLOCKQUOTE / FOUNDER QUOTE ---- */
+
+.founder-quote {
+  border-left: 3px solid var(--arturic-mid);
+  padding: 1rem 1.5rem;
+  margin: 2rem 0;
+  background-color: #f0ede4;
+  font-style: italic;
+  color: var(--arturic-gray);
+}
+
+.founder-quote .attribution {
+  display: block;
+  margin-top: 0.75rem;
+  font-style: normal;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--arturic-dark);
+  text-transform: uppercase;
+}
+
+/* ---- TABLES ---- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.9rem;
+}
+
+th {
+  background-color: var(--arturic-dark);
+  color: var(--arturic-white);
+  text-align: left;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--arturic-border);
+  color: #333;
+}
+
+tr:nth-child(even) {
+  background-color: #f0ede4;
+}
+
+/* ---- RULES / COMPLIANCE LIST ---- */
+
+.rule-list {
+  list-style: none;
+  margin-left: 0;
+  counter-reset: rule-counter;
+}
+
+.rule-list li {
+  counter-increment: rule-counter;
+  padding: 0.75rem 1rem 0.75rem 3.5rem;
+  margin-bottom: 0.5rem;
+  background-color: #f0ede4;
+  border-left: 3px solid var(--arturic-light);
+  position: relative;
+}
+
+.rule-list li::before {
+  content: counter(rule-counter);
+  position: absolute;
+  left: 1rem;
+  top: 0.75rem;
+  font-weight: 700;
+  color: var(--arturic-dark);
+  font-size: 0.85rem;
+}
+
+.rule-list.start-7 {
+  counter-reset: rule-counter 6;
+}
+
+.rule-list li.restricted {
+  border-left-color: var(--arturic-red);
+  background-color: #f5eaea;
+}
+
+/* ---- FORMS ---- */
+
+.access-form {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f0ede4;
+  border: 1px solid var(--arturic-border);
+}
+
+.access-form label {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--arturic-dark);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.access-form input[type="text"],
+.access-form input[type="password"] {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--arturic-border);
+  background-color: var(--arturic-white);
+  font-family: inherit;
+  font-size: 0.95rem;
+  letter-spacing: 0.15em;
+  color: var(--arturic-black);
+  margin-bottom: 1rem;
+}
+
+.access-form input:focus {
+  outline: 2px solid var(--arturic-mid);
+  outline-offset: 1px;
+}
+
+.access-form button {
+  display: block;
+  width: 100%;
+  padding: 0.7rem;
+  background-color: var(--arturic-dark);
+  color: var(--arturic-white);
+  border: none;
+  font-family: inherit;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.access-form button:hover {
+  background-color: var(--arturic-mid);
+}
+
+.access-error {
+  color: var(--arturic-red);
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  display: none;
+}
+
+/* ---- NOTICE / INFO BOX ---- */
+
+.notice {
+  padding: 1rem 1.25rem;
+  background-color: #eae8df;
+  border: 1px solid var(--arturic-border);
+  font-size: 0.85rem;
+  color: var(--arturic-gray);
+  margin: 1.5rem 0;
+}
+
+.notice.restricted {
+  border-left: 3px solid var(--arturic-red);
+  background-color: #f5eaea;
+  color: var(--arturic-red);
+}
+
+/* ---- HIDDEN CONTENT ---- */
+
+.hidden {
+  display: none;
+}
+
+/* ---- FOOTER ---- */
+
+.site-footer {
+  background-color: var(--arturic-dark);
+  color: var(--arturic-light);
+  text-align: center;
+  padding: 1.25rem 2rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: auto;
+}
+
+/* ---- SPECIAL: CALIBRATION PAGE ---- */
+
+.commendation-badge {
+  width: 200px;
+  height: 200px;
+  margin: 2rem auto;
+  border: 3px solid var(--arturic-dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: linear-gradient(135deg, #f0ede4 0%, var(--arturic-pale) 100%);
+  position: relative;
+}
+
+.commendation-badge::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid var(--arturic-mid);
+  border-radius: 50%;
+}
+
+.commendation-badge .star {
+  font-size: 2rem;
+  color: var(--arturic-dark);
+  line-height: 1;
+}
+
+.commendation-badge .label {
+  font-size: 0.55rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--arturic-dark);
+  margin-top: 0.4rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.commendation-badge .quarter {
+  font-size: 0.5rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--arturic-mid);
+  margin-top: 0.15rem;
+}
+
+/* ---- SPECIAL: HERITAGE PAGE ---- */
+
+.lineage-list {
+  list-style: none;
+  margin-left: 0;
+  border-left: 2px solid var(--arturic-mid);
+  padding-left: 1.5rem;
+}
+
+.lineage-list li {
+  padding: 0.6rem 0;
+  position: relative;
+}
+
+.lineage-list li::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: var(--arturic-mid);
+  border-radius: 50%;
+  position: absolute;
+  left: -2rem;
+  top: 1rem;
+}
+
+.lineage-list .name {
+  font-weight: 600;
+  color: var(--arturic-dark);
+}
+
+.lineage-list .title {
+  font-size: 0.85rem;
+  color: var(--arturic-gray);
+}
+
+.creed-document {
+  border: 2px solid var(--arturic-dark);
+  padding: 2rem;
+  margin: 2rem 0;
+  background: linear-gradient(135deg, #f5f2ea 0%, #ede9df 100%);
+  position: relative;
+}
+
+.creed-document::before {
+  content: "ARCHIVAL DOCUMENT";
+  position: absolute;
+  top: -0.6rem;
+  left: 1.5rem;
+  background-color: var(--arturic-white);
+  padding: 0 0.75rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  color: var(--arturic-mid);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.creed-document p {
+  font-style: italic;
+  line-height: 1.9;
+  color: #444;
+}
+
+.artifact-plaque {
+  border: 2px solid var(--arturic-dark);
+  padding: 1.5rem 2rem;
+  margin: 2rem auto;
+  max-width: 420px;
+  text-align: center;
+  background: linear-gradient(180deg, #e8e4d8 0%, #ddd9cd 100%);
+  position: relative;
+  box-shadow: inset 0 0 0 4px #e8e4d8, inset 0 0 0 5px var(--arturic-mid);
+}
+
+.artifact-plaque::before {
+  content: "FOUNDER'S ARTIFACT";
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--arturic-mid);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.artifact-row {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1.1rem;
+  letter-spacing: 0.3em;
+  color: var(--arturic-dark);
+  margin: 0.5rem 0;
+  font-weight: 700;
+}
+
+.artifact-plaque .separator {
+  width: 40px;
+  height: 1px;
+  background-color: var(--arturic-mid);
+  margin: 0.75rem auto;
+}
+
+/* ---- RESPONSIVE ---- */
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 1rem 1.25rem;
+  }
+
+  .site-nav {
+    padding: 0.5rem 1.25rem;
+  }
+
+  .site-nav ul {
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .content {
+    padding: 2rem 1.25rem 3rem;
+  }
+
+  .artifact-plaque {
+    padding: 1rem 1.25rem;
+  }
+}
