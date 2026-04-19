@@ -3,3 +3,4 @@ notebook
 pandas
 ipykernel
 pillow
+pytest

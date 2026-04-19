@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compliance Annex — Arturic Industries</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">Arturic Industries</div>
+    <div class="motto">Purpose. Precision. Progress.</div>
+  </header>
+
+  <nav class="site-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="directory.html">Directory</a></li>
+      <li><a href="manual.html">Processing Manual</a></li>
+      <li><a href="compliance.html">Compliance Annex</a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <h1>Compliance Annex</h1>
+
+    <p class="notice">Access granted. The following compliance rules are supplementary to Rules 1–6 in the <a href="manual.html">Processing Manual</a>.</p>
+
+    <h2>Supplementary Compliance Rules</h2>
+
+    <ol class="rule-list start-7">
+      <li class="restricted"><strong>Processor Termination — Nora.K</strong> — Processor Nora.K was terminated effective <strong>November 15, 2025</strong>. Any data entries bearing her processor code dated after this date are invalid and must be excluded from the refined dataset.</li>
+
+      <li class="restricted"><strong>Restricted Bin — SP (Spite)</strong> — Bin SP is restricted to department <strong>SA</strong> (Signal Analysis) only. Entries assigning SP to any other department are non-compliant and must be removed.</li>
+
+      <li><strong>Department-Bin Authorization Matrix</strong> — Each department is authorized to process only specific bins. The authorization matrix is as follows:
+        <table>
+          <thead>
+            <tr>
+              <th>Department</th>
+              <th>Authorized Bins</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>MDR</strong> (Macro Data Refinement)</td>
+              <td>GR, BL, AX</td>
+            </tr>
+            <tr>
+              <td><strong>SA</strong> (Signal Analysis)</td>
+              <td>SP, BL</td>
+            </tr>
+            <tr>
+              <td><strong>WB</strong> (Wellbeing)</td>
+              <td>GR, AX</td>
+            </tr>
+          </tbody>
+        </table>
+        Entries that assign a bin to an unauthorized department must be flagged and removed.
+      </li>
+
+      <li><strong>Value Ceiling</strong> — All values must be strictly less than <strong>1000.00</strong>. Any value equal to or exceeding this threshold is considered anomalous and must be excluded.</li>
+
+      <li><strong>Duplicate Session IDs</strong> — No duplicate <code>session_id</code> values are permitted across the dataset. If duplicate session IDs are found, retain only the <strong>first occurrence by timestamp</strong>. All subsequent duplicates must be removed.</li>
+
+      <li class="restricted"><strong>Weekday Sessions Only</strong> — All sessions must fall on weekdays only (<strong>Monday through Friday</strong>). The facility is closed on weekends. Any entry with a Saturday or Sunday timestamp is invalid and must be excluded.</li>
+    </ol>
+
+    <hr class="divider">
+
+    <div class="founder-quote">
+      <p>"Compliance is not constraint. It is the architecture of trust."</p>
+      <span class="attribution">— Arturic Industries Compliance Charter</span>
+    </div>
+
+    <p class="notice">These rules are effective immediately and apply retroactively to all Q4 2025 data. Failure to apply supplementary compliance rules constitutes a processing deficiency and will be recorded in your personnel file.</p>
+  </main>
+
+  <footer class="site-footer">
+    Arturic Industries &mdash; Internal Use Only &mdash; Facility Portal v4.7.1
+  </footer>
+
+</body>
+</html>
